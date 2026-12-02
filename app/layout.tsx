@@ -51,13 +51,6 @@ const organizationSchema = {
   email: company.email,
   slogan: company.tagline,
   url: "https://valuepartnersllc.com",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: company.address.street,
-    addressLocality: company.address.city,
-    addressRegion: company.address.state,
-    addressCountry: company.address.country,
-  },
   sameAs: [
     company.social.instagram,
     company.social.facebook,

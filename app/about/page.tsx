@@ -32,7 +32,7 @@ export default function AboutPage() {
               curate products that deliver real value at honest prices.
             </p>
             <p className="mt-4">
-              Based in Chesapeake, Virginia, we work with reliable suppliers to offer competitive
+              We work with reliable suppliers to offer competitive
               prices without compromising on quality. Every product in our catalog is selected with
               care, and our team is dedicated to making your shopping experience smooth from browsing
               to checkout.
