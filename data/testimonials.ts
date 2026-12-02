@@ -20,7 +20,7 @@ export const testimonials: Testimonial[] = [
     name: "David K.",
     rating: 5,
     text: "Really happy with the AquaShelf Shower Caddy Organizer. Adjustable shelves was the reason I chose it, and it lives up to it. Tool-free installation is a nice bonus.",
-    location: "Chesapeake, VA",
+    location: "Austin, TX",
   },
   {
     id: "4",
